@@ -1,0 +1,6 @@
+{
+  "name": "صدى ستوديو — استنساخ الصوت عبر Colab T4",
+  "description": "استوديو ويب متكامل لتحليل الصوت واستنساخه والتدريب عليه باستخدام بطاقة Colab T4 GPU وتقنيات XTTS-v2 و RVC والذكاء الاصطناعي.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
